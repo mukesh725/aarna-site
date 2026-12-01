@@ -766,6 +766,69 @@ window.AARNA_DATA = {
 ],
   institutional: [
   {
+    "id": "inst-1",
+    "description": "Acetaminophen 500mg Tablets Unit Dose",
+    "category": "Pain Relief & Fever",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0002-4",
+    "caseSize": "100 tablets/box"
+  },
+  {
+    "id": "inst-2",
+    "description": "Diphenhydramine HCl 25mg Tablets Unit Dose",
+    "category": "Allergy Relief",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0004-3",
+    "caseSize": "100 tablets/box"
+  },
+  {
+    "id": "inst-3",
+    "description": "Senna 8.6mg Tablets Unit Dose",
+    "category": "Digestive Health",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0006-4",
+    "caseSize": "100 tablets/box"
+  },
+  {
+    "id": "inst-4",
+    "description": "Meclizine 25mg Tablets Unit Dose",
+    "category": "Digestive Health",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0143-3",
+    "caseSize": "100 tablets/box"
+  },
+  {
+    "id": "inst-5",
+    "description": "Aspirin 81mg Tablets Unit Dose",
+    "category": "Pain Relief & Fever",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0003-3",
+    "caseSize": "100 tablets/box"
+  },
+  {
+    "id": "inst-6",
+    "description": "Calcium Chewable Antacid (Peppermint) 500mg Tablets Unit Dose",
+    "category": "Digestive Health",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0145-3",
+    "caseSize": "100 tablets/box"
+  },
+  {
+    "id": "inst-7",
+    "description": "Calcium + Vitamin D 600mg/400IU Tablets Unit Dose",
+    "category": "Vitamins & Supplements",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0025-2",
+    "caseSize": "100 tablets/box"
+  },
+  {
     "id": "inst-8",
     "description": "Senna Syrup 8.6mg/5mL Oral Liquid Unit Dose",
     "category": "Digestive Health",
@@ -818,6 +881,69 @@ window.AARNA_DATA = {
     "packQty": "72",
     "ndc": "82568-0146-2",
     "caseSize": "72 cups/box"
+  },
+  {
+    "id": "inst-14",
+    "description": "Vitamin A&D Diaper Rash Ointment & Skin Protectant 5g Unit Dose",
+    "category": "Topical & Skin Care",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0068-3",
+    "caseSize": "100 packets/box"
+  },
+  {
+    "id": "inst-15",
+    "description": "Calmocare (Zinc Oxide 20.4% + Menthol 0.44%) Ointment 3.5g Unit Dose",
+    "category": "Topical & Skin Care",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0062-4",
+    "caseSize": "100 packets/box"
+  },
+  {
+    "id": "inst-16",
+    "description": "Hydrocortisone 1% Cream 0.9g Unit Dose",
+    "category": "Topical & Skin Care",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0060-3",
+    "caseSize": "100 packets/box"
+  },
+  {
+    "id": "inst-17",
+    "description": "Bacitracin Ointment 400IU/g 0.9g Unit Dose",
+    "category": "Topical & Skin Care",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0147-2",
+    "caseSize": "100 packets/box"
+  },
+  {
+    "id": "inst-18",
+    "description": "Petrolatum Ointment 5g Unit Dose",
+    "category": "Topical & Skin Care",
+    "unit": "BOX",
+    "packQty": "100",
+    "ndc": "82568-0148-5",
+    "caseSize": "100 packets/box"
+  },
+  {
+    "id": "inst-19",
+    "description": "Psyllium Husk Regular Powder 5g Unit Dose",
+    "category": "Digestive Health",
+    "unit": "BOX",
+    "packQty": "30",
+    "ndc": "82568-0029-5",
+    "caseSize": "30 packets/box"
+  },
+  {
+    "id": "inst-20",
+    "description": "Psyllium Husk Orange Flavor Powder 5g Unit Dose",
+    "category": "Digestive Health",
+    "unit": "BOX",
+    "packQty": "30",
+    "ndc": "82568-0030-3",
+    "caseSize": "30 packets/box"
   },
   {
     "id": "inst-21",

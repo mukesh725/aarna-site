@@ -7,9 +7,9 @@
   'use strict';
 
   const STORAGE_KEYS = {
-    RETAIL: 'aarna_products_retail_v5',
-    DEVICES: 'aarna_products_devices_v5',
-    INSTITUTIONAL: 'aarna_products_institutional_v5',
+    RETAIL: 'aarna_products_retail_v6',
+    DEVICES: 'aarna_products_devices_v6',
+    INSTITUTIONAL: 'aarna_products_institutional_v6',
     CONTENT: 'aarna_site_content_v4',
     MEDIA: 'aarna_site_media_v3',
     INQUIRIES: 'aarna_contact_inquiries',
@@ -27,6 +27,9 @@
     localStorage.removeItem('aarna_products_retail_v4');
     localStorage.removeItem('aarna_products_devices_v4');
     localStorage.removeItem('aarna_products_institutional_v4');
+    localStorage.removeItem('aarna_products_retail_v5');
+    localStorage.removeItem('aarna_products_devices_v5');
+    localStorage.removeItem('aarna_products_institutional_v5');
   } catch (e) {}
 
   // Default content fallback covering all sections of the site
