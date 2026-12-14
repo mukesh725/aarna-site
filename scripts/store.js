@@ -7,9 +7,9 @@
   'use strict';
 
   const STORAGE_KEYS = {
-    RETAIL: 'aarna_products_retail_v6',
-    DEVICES: 'aarna_products_devices_v6',
-    INSTITUTIONAL: 'aarna_products_institutional_v6',
+    RETAIL: 'aarna_products_retail_v7',
+    DEVICES: 'aarna_products_devices_v7',
+    INSTITUTIONAL: 'aarna_products_institutional_v7',
     CONTENT: 'aarna_site_content_v4',
     MEDIA: 'aarna_site_media_v3',
     INQUIRIES: 'aarna_contact_inquiries',
@@ -30,6 +30,9 @@
     localStorage.removeItem('aarna_products_retail_v5');
     localStorage.removeItem('aarna_products_devices_v5');
     localStorage.removeItem('aarna_products_institutional_v5');
+    localStorage.removeItem('aarna_products_retail_v6');
+    localStorage.removeItem('aarna_products_devices_v6');
+    localStorage.removeItem('aarna_products_institutional_v6');
   } catch (e) {}
 
   // Default content fallback covering all sections of the site
@@ -51,7 +54,7 @@
     hero_subbar_left: 'TRUSTED HEALTHCARE SOLUTIONS',
     hero_subbar_right: 'QUALITY · RELIABILITY · CARE',
     hero_proof_line1: 'Supplying 500+ Healthcare Institutions.',
-    hero_proof_line2: 'Get the real results.',
+    hero_proof_line2: '',
 
     // Home Page - Section 2: Product Showcase (3 Divisions)
     showcase_heading: 'Find the product you need',

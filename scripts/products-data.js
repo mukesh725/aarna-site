@@ -355,7 +355,7 @@ window.AARNA_DATA = {
   },
   {
     "id": "ret-45",
-    "description": "SENNA NATRUAL LAXATIVE SYRUP 8.8MG/5ML-8OZ",
+    "description": "SENNA NATURAL LAXATIVE SYRUP 8.8MG/5ML-8OZ",
     "category": "Digestive Health",
     "unit": "EA",
     "caseQty": "24",
@@ -363,7 +363,7 @@ window.AARNA_DATA = {
   },
   {
     "id": "ret-46",
-    "description": "SENNA NATRUAL LAXATIVE SYRUP SUGAR FREE 8.8MG/5ML-8OZ",
+    "description": "SENNA NATURAL LAXATIVE SYRUP SUGAR FREE 8.8MG/5ML-8OZ",
     "category": "Digestive Health",
     "unit": "EA",
     "caseQty": "24",
