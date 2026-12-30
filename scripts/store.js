@@ -10,7 +10,7 @@
     RETAIL: 'aarna_products_retail_v7',
     DEVICES: 'aarna_products_devices_v7',
     INSTITUTIONAL: 'aarna_products_institutional_v7',
-    CONTENT: 'aarna_site_content_v4',
+    CONTENT: 'aarna_site_content_v5',
     MEDIA: 'aarna_site_media_v3',
     INQUIRIES: 'aarna_contact_inquiries',
     AUTH: 'aarna_admin_session'
@@ -21,6 +21,7 @@
     localStorage.removeItem('aarna_site_content');
     localStorage.removeItem('aarna_site_content_v2');
     localStorage.removeItem('aarna_site_content_v3');
+    localStorage.removeItem('aarna_site_content_v4');
     localStorage.removeItem('aarna_products_retail_v3');
     localStorage.removeItem('aarna_products_devices_v3');
     localStorage.removeItem('aarna_products_institutional_v3');
@@ -43,6 +44,8 @@
     footer_desc: 'AARNA USA supplies OTC medicines and medical supplies to healthcare institutions, pharmacies and retailers. Institutional unit-dose formats are available for selected OTC medicines.',
     contact_phone: '(866) 906-6239',
     contact_email: 'info@aarnaus.com',
+    corporate_address_line1: '80 Davids Dr, Suite 200A',
+    corporate_address_line2: 'Hauppauge, NY 11788',
     contact_address_line1: '2080 Enterprise Dr NE',
     contact_address_line2: 'Leland, NC 28451',
     contact_hours: 'Monday through Friday, 8:00 AM – 5:00 PM EST',

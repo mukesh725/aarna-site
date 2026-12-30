@@ -57,14 +57,24 @@
         },
         "image": "https://www.aarnaus.com/assets/images/hero-tablets-bg.webp",
         "description": "AARNA USA supplies OTC medicines, institutional unit-dose products, and medical supplies to pharmacies, hospitals, and distributors nationwide.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "2080 Enterprise Dr NE",
-          "addressLocality": "Leland",
-          "addressRegion": "NC",
-          "postalCode": "28451",
-          "addressCountry": "US"
-        },
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "80 Davids Dr, Suite 200A",
+            "addressLocality": "Hauppauge",
+            "addressRegion": "NY",
+            "postalCode": "11788",
+            "addressCountry": "US"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "2080 Enterprise Dr NE",
+            "addressLocality": "Leland",
+            "addressRegion": "NC",
+            "postalCode": "28451",
+            "addressCountry": "US"
+          }
+        ],
         "telephone": "+1-866-906-6239",
         "email": "info@aarnaus.com",
         "priceRange": "$$"
@@ -752,7 +762,8 @@
         <div class="footer-column">
           <h4>Get in Touch</h4>
           <div class="footer-contact-info">
-            <p data-cms-key="contact_address_line1">2080 Enterprise Dr NE<br>Leland, NC 28451</p>
+            <p><strong>Corporate Office:</strong><br><span data-cms-key="corporate_address_line1">80 Davids Dr, Suite 200A</span><br><span data-cms-key="corporate_address_line2">Hauppauge, NY 11788</span></p>
+            <p><strong>Operations Location:</strong><br><span data-cms-key="contact_address_line1">2080 Enterprise Dr NE</span><br><span data-cms-key="contact_address_line2">Leland, NC 28451</span></p>
             <p><a href="tel:8669066239" data-cms-key="contact_phone">(866) 906-6239</a></p>
             <p><a href="mailto:info@aarnaus.com" data-cms-key="contact_email">info@aarnaus.com</a></p>
           </div>
@@ -784,7 +795,7 @@
   </footer>
 
   <script src="scripts/products-data.js?v=6.0"></script>
-  <script src="scripts/store.js?v=6.0"></script>
+  <script src="scripts/store.js?v=7.0"></script>
   <script src="scripts/app.js?v=6.0"></script>
 </body>
 

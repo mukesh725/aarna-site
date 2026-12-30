@@ -48,14 +48,24 @@
       "name": "AARNA USA",
       "telephone": "+1-866-906-6239",
       "email": "info@aarnaus.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "2080 Enterprise Dr NE",
-        "addressLocality": "Leland",
-        "addressRegion": "NC",
-        "postalCode": "28451",
-        "addressCountry": "US"
-      }
+      "address": [
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "80 Davids Dr, Suite 200A",
+          "addressLocality": "Hauppauge",
+          "addressRegion": "NY",
+          "postalCode": "11788",
+          "addressCountry": "US"
+        },
+        {
+          "@type": "PostalAddress",
+          "streetAddress": "2080 Enterprise Dr NE",
+          "addressLocality": "Leland",
+          "addressRegion": "NC",
+          "postalCode": "28451",
+          "addressCountry": "US"
+        }
+      ]
     }
   }
   </script>
@@ -200,7 +210,7 @@
               </div>
             </div>
 
-            <!-- Address -->
+            <!-- Corporate Office Address -->
             <div class="contact-info-row">
               <div class="contact-info-icon" aria-hidden="true">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -209,6 +219,22 @@
                 </svg>
               </div>
               <div class="contact-info-text">
+                <strong>Corporate Office</strong><br>
+                <span data-cms-key="corporate_address_line1">80 Davids Dr, Suite 200A</span><br>
+                <span data-cms-key="corporate_address_line2">Hauppauge, NY 11788</span>
+              </div>
+            </div>
+
+            <!-- Operations Location Address -->
+            <div class="contact-info-row">
+              <div class="contact-info-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-info-text">
+                <strong>Operations Location</strong><br>
                 <span data-cms-key="contact_address_line1">2080 Enterprise Dr NE</span><br>
                 <span data-cms-key="contact_address_line2">Leland, NC 28451</span>
               </div>
@@ -379,7 +405,14 @@
               <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
               <circle cx="12" cy="10" r="3"></circle>
             </svg>
-            <span>2080 Enterprise Dr NE<br>Leland, NC 28451</span>
+            <span><strong>Corporate Office:</strong><br>80 Davids Dr, Suite 200A, Hauppauge, NY 11788</span>
+          </div>
+          <div class="contact-touch-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span><strong>Operations Location:</strong><br>2080 Enterprise Dr NE, Leland, NC 28451</span>
           </div>
         </div>
       </div>
@@ -400,7 +433,7 @@
   </footer>
 
   <script src="scripts/products-data.js?v=6.0"></script>
-  <script src="scripts/store.js?v=6.0"></script>
+  <script src="scripts/store.js?v=7.0"></script>
   <script src="scripts/app.js?v=6.0"></script>
   <script src="scripts/contact.js?v=3.2"></script>
 </body>
